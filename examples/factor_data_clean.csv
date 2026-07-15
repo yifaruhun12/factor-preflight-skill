@@ -1,0 +1,10 @@
+date,security_id,factor_value,forward_return,industry,market_cap,universe_member,horizon
+2026-01-01,AAA,1.0,0.010,Tech,1000000,true,1D
+2026-01-01,BBB,2.0,0.015,Finance,1500000,true,1D
+2026-01-01,CCC,3.0,0.020,Health,1200000,true,1D
+2026-01-02,AAA,1.2,0.012,Tech,1010000,true,1D
+2026-01-02,BBB,2.1,0.016,Finance,1510000,true,1D
+2026-01-02,CCC,3.2,0.021,Health,1210000,true,1D
+2026-01-03,AAA,1.4,0.014,Tech,1020000,true,1D
+2026-01-03,BBB,2.2,0.017,Finance,1520000,true,1D
+2026-01-03,CCC,3.3,0.022,Health,1220000,true,1D

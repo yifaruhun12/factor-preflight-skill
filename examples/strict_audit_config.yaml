@@ -1,0 +1,41 @@
+columns:
+  date: date
+  security: security_id
+  factor: factor_value
+  forward_return: forward_return
+  industry: industry
+  market_cap: market_cap
+  universe_member: universe_member
+  horizon: horizon
+
+thresholds:
+  minimum_daily_observations: 3
+  minimum_coverage_rate: 0.80
+  minimum_unique_values: 3
+  maximum_missing_rate: 0.05
+  maximum_outlier_rate: 0.25
+  maximum_identical_value_ratio: 0.80
+  maximum_universe_change_rate: 0.50
+  minimum_ic_observations: 3
+  quantile_groups: 3
+
+outlier:
+  method: mad
+  threshold: 5.0
+
+time_series:
+  maximum_stale_observations: 3
+  equality_tolerance: 1.0e-12
+  missing_breaks_streak: true
+  distribution_shift_window: 3
+  distribution_shift_threshold: 8.0
+
+label_analysis:
+  enabled: true
+  calculate_pearson_ic: true
+  calculate_rank_ic: true
+  calculate_quantile_returns: true
+
+runtime:
+  strict: true
+  max_examples_per_finding: 20
